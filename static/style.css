@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    color: #20243a;
+    background: linear-gradient(135deg, #e9e7ff, #f8f7ff);
+}
+
+.card {
+    width: 100%;
+    max-width: 460px;
+    padding: 32px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 14px 40px rgba(45, 35, 100, 0.12);
+}
+
+.lock-icon {
+    font-size: 34px;
+    text-align: center;
+}
+
+h1 {
+    margin: 12px 0 8px;
+    text-align: center;
+    color: #51409a;
+}
+
+.subtitle, .note {
+    color: #77758a;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.subtitle {
+    margin: 0 0 28px;
+}
+
+label {
+    font-weight: 600;
+}
+
+.result-row {
+    display: flex;
+    gap: 8px;
+    margin: 9px 0 24px;
+}
+
+.result-row input {
+    min-width: 0;
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #dedbea;
+    border-radius: 9px;
+    font-size: 15px;
+    background: #faf9ff;
+}
+
+button {
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.secondary {
+    color: #51409a;
+    background: #eeeaff;
+}
+
+.length-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.length-heading strong {
+    color: #51409a;
+}
+
+.range {
+    width: 100%;
+    margin: 16px 0 22px;
+    accent-color: #6652bd;
+}
+
+.options {
+    display: grid;
+    gap: 13px;
+    margin-bottom: 24px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 400;
+}
+
+.option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #6652bd;
+}
+
+.generate {
+    width: 100%;
+    padding: 15px;
+    color: white;
+    background: #604caf;
+    font-size: 16px;
+}
+
+.generate:hover {
+    background: #4c3995;
+}
+
+.message {
+    min-height: 20px;
+    text-align: center;
+    color: #32834b;
+    font-size: 14px;
+}
+
+.note {
+    margin-bottom: 0;
+    font-size: 12px;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 24px 20px;
+    }
+}

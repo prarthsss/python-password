@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="card">
+        <div class="lock-icon">🔐</div>
+        <h1>Password Generator</h1>
+        <p class="subtitle">Create a strong, random password in seconds.</p>
+
+        <label for="password">Your password</label>
+        <div class="result-row">
+            <input id="password" type="text" placeholder="Your password appears here" readonly>
+            <button id="copyButton" class="secondary" type="button">Copy</button>
+        </div>
+
+        <div class="length-heading">
+            <label for="length">Password length</label>
+            <strong id="lengthValue">12</strong>
+        </div>
+        <input id="length" class="range" type="range" min="4" max="64" value="12">
+
+        <section class="options">
+            <label class="option"><input id="letters" type="checkbox" checked> Letters (A–Z, a–z)</label>
+            <label class="option"><input id="numbers" type="checkbox" checked> Numbers (0–9)</label>
+            <label class="option"><input id="symbols" type="checkbox"> Symbols (!@#$...)</label>
+        </section>
+
+        <button id="generateButton" class="generate" type="button">Generate password</button>
+        <p id="message" class="message" aria-live="polite"></p>
+        <p class="note">Tip: Use a longer password with a mix of character types.</p>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
